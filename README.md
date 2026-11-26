@@ -147,6 +147,8 @@ Detalhes em [`app/README.md`](app/README.md#visualizar-sem-backend-dados-mock).
 | API — health | http://localhost:8080/actuator/health |
 | pgAdmin | http://localhost:5050 (`admin@tcc.com` / `admin`) |
 | PostgreSQL/TimescaleDB | `localhost:5435` (usuário/senha/banco: `tcc` / `tcc` / `tcc_telemetria`) |
+| TCC-Sensor-Setup | http://192.168.4.1 |
+
 
 ## Testes
 
